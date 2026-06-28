@@ -1,0 +1,1 @@
+Developed clone of Amazon's homepage using HTML5 and CSS3.Recreated the navigation bar, hero section, product categories, and footer with a layout similar to Amazon. Used Flex box and CSS styling techniques to create a clean and responsive user website.
